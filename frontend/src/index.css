@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+* {
+    font-family: cursive, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+    background-color: #050011;
+    color: white;
+    font-family: 'Inter', cursive, system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Light mode form input styles - ensure text is visible */
+input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+textarea,
+select {
+    color: #1f2937 !important;
+}
+
+input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"])::placeholder,
+textarea::placeholder {
+    color: #6b7280 !important;
+    opacity: 1 !important;
+}
+
+/* Dark mode form input styles for system dark theme */
+@media (prefers-color-scheme: dark) {
+
+    input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+    textarea,
+    select {
+        background-color: #1f2937 !important;
+        border-color: #374151 !important;
+        color: #f9fafb !important;
+    }
+
+    input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"])::placeholder,
+    textarea::placeholder {
+        color: #9ca3af !important;
+        opacity: 1 !important;
+    }
+
+    input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):hover,
+    textarea:hover,
+    select:hover {
+        background-color: #283548 !important;
+    }
+
+    input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):focus,
+    textarea:focus,
+    select:focus {
+        background-color: #283548 !important;
+        border-color: transparent !important;
+    }
+
+    /* File input styling for dark mode */
+    input[type="file"] {
+        color: #d1d5db !important;
+    }
+
+    /* Labels in dark mode */
+    label {
+        color: #e5e7eb !important;
+    }
+
+    /* Select dropdown options */
+    option {
+        background-color: #1f2937 !important;
+        color: #f9fafb !important;
+    }
+}
